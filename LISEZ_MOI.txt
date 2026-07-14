@@ -1,0 +1,11 @@
+4 SEASONS YARD SAVER — V4.1 IMAGES CORRIGÉES
+
+Cette version corrige les images blanches ou cassées.
+Les photos des six services et la bannière sont intégrées directement dans le site.
+
+ÉTAPES :
+1. Ferme l'ancien site et la fenêtre noire.
+2. Extrais complètement ce ZIP.
+3. Ouvre le dossier extrait.
+4. Double-clique sur LANCER_V4_1_IMAGES_CORRIGEES.bat.
+5. Ne lance jamais le fichier depuis l'intérieur du ZIP.
